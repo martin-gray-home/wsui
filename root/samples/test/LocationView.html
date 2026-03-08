@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8">
+
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.classless.min.css">
+    <link rel="stylesheet" href="../../wsui/styles/customize.css">
+
+    <script type="importmap" >
+        {
+             "imports": {
+                 "@wsui/wsui": "../../wsui/index.js",
+                 "test": "../src/test/index.js"
+            }
+        }
+    </script>
+
+    <script type="module">
+        import * as wsui from "@wsui/wsui";
+        import "test";
+        //import { Mocking } from "./Mocking.js";
+
+        // Install mocks before enabling views
+        //await Mocking.install();
+    </script>
+
+    <!-- BeerCSS -->
+    <title>WSUI View Sample</title>
+</head>
+
+<body>
+
+    <article>
+        <h1>WSUI Sample View</h1>
+
+        <test-weather-view></test-weather-view>
+    </article>
+
+</body>
+</html>

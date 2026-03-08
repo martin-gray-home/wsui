@@ -1,0 +1,23 @@
+:root {
+    --pico-font-family-sans-serif: "Inter", system-ui, sans-serif;
+}
+
+nav {
+    padding-inline: 1rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0 0 0 0;
+    font-weight: 400; /* ExtraLight */
+}
+
+
+main > article {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+main > article > article {
+    flex: 1 1 300px;
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "url": "http://localhost:4173/badminton/test/BadmintonView",
+    "scriptId": "6",
+    "source": "\n        const useLocal = location.hostname === \"localhost\";\n\n        const map = {\n            imports: {\n                \"@wsui/wsui\": useLocal  ? \"../../wsui/index.js\" : \"/node_modules/@wsui/wsui/index.js\",\n                \"badminton\": useLocal  ? \"../../badminton/index.js\" : \"/node_modules/badminton/index.js\"\n            }\n        };\n\n        console.info(\"Loading import map:\", map)\n\n        const script = document.createElement(\"script\");\n        script.type = \"importmap\";\n        script.textContent = JSON.stringify(map);\n        document.currentScript.after(script);\n    ",
+    "functions": [
+      {
+        "functionName": "",
+        "isBlockCoverage": true,
+        "ranges": [
+          {
+            "startOffset": 0,
+            "endOffset": 583,
+            "count": 1
+          },
+          {
+            "startOffset": 171,
+            "endOffset": 208,
+            "count": 0
+          },
+          {
+            "startOffset": 278,
+            "endOffset": 314,
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+]

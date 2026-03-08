@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@wsui/wsui": "file:../wsui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "playwright": "^1.57.0"
+  },
+  "scripts": {
+    "postinstall": "playwright install"
+  }
+}

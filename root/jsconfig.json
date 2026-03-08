@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "wsui": [
+        "wsui/index.js"
+      ],
+      "samples": [
+        "samples/index.js"
+      ]
+
+    }
+  }
+}

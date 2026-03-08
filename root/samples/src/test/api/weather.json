@@ -1,0 +1,59 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Open Meteo Weather API",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.open-meteo.com"
+    }
+  ],
+  "paths": {
+    "/v1/forecast": {
+      "get": {
+        "operationId": "getCurrentWeather",
+        "summary": "Get weather forecast data",
+        "parameters": [
+          {
+            "name": "latitude",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "longitude",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Weather forecast result",
+            "content": {
+              "application/json": {
+                "example": {
+                  "latitude": 51.5,
+                  "longitude": -0.1,
+                  "timezone": "Europe/London",
+                  "current_weather": {
+                    "temperature": 9.2,
+                    "windspeed": 12.4,
+                    "winddirection": 260,
+                    "weathercode": 3,
+                    "time": "2025-01-01T12:00"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

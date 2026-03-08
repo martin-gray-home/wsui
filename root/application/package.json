@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@wsui/wsui": "file:../wsui"
+  }
+}

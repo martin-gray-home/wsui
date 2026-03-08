@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+
+
+    <link
+            rel="stylesheet"
+            href="https://unpkg.com/@picocss/pico@latest/css/pico.min.css"
+    >
+
+    <title>WSUI Demo</title>
+
+    <script type="importmap" >
+        {
+             "imports": {
+                 "wsui": "../wsui/index.js",
+                 "weather": "../samples/src/weather/index.js"
+            }
+        }
+    </script>
+
+    <script type="module">
+        import * as wsui from "wsui";
+        import "weather"; // Must import to register the views inside the modules
+
+        wsui.ViewLoader.enable() // Must enable the view loader so hey bind as required
+    </script>
+
+</head>
+
+<body>
+
+    <article>
+        <h1>WSUI Sample Views</h1>
+        <wsui view="weather:WeatherView" context=""></wsui>
+    </article>
+
+</body>
+</html>

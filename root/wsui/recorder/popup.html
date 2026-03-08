@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Recorder</title>
+    <style>
+        body { font: 13px system-ui, sans-serif; padding: 12px; width: 260px; }
+        button { width: 100%; padding: 10px; margin: 6px 0; }
+        .row { display: flex; gap: 8px; }
+        .row button { width: 50%; }
+        #status { margin-top: 8px; opacity: 0.85; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+<div class="row">
+    <button id="startButton">Start</button>
+    <button id="stopButton">Stop</button>
+</div>
+<button id="downloadButton">Download JSONL</button>
+<button id="clearButton">Clear</button>
+<div id="status"></div>
+
+<script src="popup.js"></script>
+</body>
+</html>

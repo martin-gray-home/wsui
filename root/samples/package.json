@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@wsui/wsui": "file:../wsui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Reading Badminton Sheets API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/sessions": {
+      "get": {
+        "operationId": "getSessions",
+        "responses": {
+          "200": {
+            "description": "Sessions data from Google Sheets",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": { "type": "string" },
+                      "day": { "type": "string" },
+                      "start_time": { "type": "string" },
+                      "end_time": { "type": "string" },
+                      "venue": { "type": "string" },
+                      "level": { "type": "string" },
+                      "active": { "type": "boolean" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "/results": {
+      "get": {
+        "operationId": "getResults",
+        "responses": {
+          "200": {
+            "description": "Match results from Google Sheets",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": { "type": "string" },
+                      "date": { "type": "string", "format": "date" },
+                      "session_id": { "type": "string" },
+                      "player_a": { "type": "string" },
+                      "player_b": { "type": "string" },
+                      "score": { "type": "string" },
+                      "winner": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "/rankings": {
+      "get": {
+        "operationId": "getRankings",
+        "responses": {
+          "200": {
+            "description": "Current rankings table",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "player": { "type": "string" },
+                      "points": { "type": "number" },
+                      "rank": { "type": "number" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "/announcements": {
+      "get": {
+        "operationId": "getAnnouncements",
+        "responses": {
+          "200": {
+            "description": "Announcements",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": { "type": "string" },
+                      "title": { "type": "string" },
+                      "body": { "type": "string" },
+                      "published_date": { "type": "string", "format": "date" },
+                      "active": { "type": "boolean" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "/settings": {
+      "get": {
+        "operationId": "getSettings",
+        "responses": {
+          "200": {
+            "description": "Key-value settings",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "key": { "type": "string" },
+                      "value": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

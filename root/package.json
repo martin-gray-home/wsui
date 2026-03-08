@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "workspaces": [
+    "wsui"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}

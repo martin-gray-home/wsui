@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+
+    <!-- BeerCSS -->
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.classless.min.css">
+
+    <title>Test Page</title>
+
+    <script type="importmap" >
+        {
+             "imports": {
+                 "@wsui/wsui": "../../wsui/index.js",
+                 "stress": "../src/test/index.js"
+            }
+        }
+    </script>
+
+    <script type="module">
+        import * as wsui from "@wsui/wsui";
+        import "stress";
+        import { Mocking } from "./Mocking.js";
+
+    </script>
+</head>
+
+<body>
+
+    <article>
+        <h1>WSUI View Demo</h1>
+
+        <test-core-binder-test-view></test-core-binder-test-view>
+    </article>
+
+</body>
+</html>

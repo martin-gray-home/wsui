@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Local Event Recorder",
+  "version": "0.1.0",
+  "description": "Records click/pointerup/keyup/input + navigation into JSONL for local dev.",
+  "permissions": ["activeTab", "scripting", "downloads", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Recorder",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "service_worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

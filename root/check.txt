@@ -1,0 +1,128 @@
+
+> typecheck
+> tsc --noEmit
+
+samples/src/test/CoreBinderTestView.js(1,23): error TS2307: Cannot find module 'wsui' or its corresponding type declarations.
+samples/src/test/CoreBinderTestView.js(111,14): error TS2551: Property 'use' does not exist on type 'CoreBinderTestView'. Did you mean 'user'?
+samples/src/test/CoreBinderTestView.js(114,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/CoreBinderTestView.js(119,14): error TS2551: Property 'use' does not exist on type 'CoreBinderTestView'. Did you mean 'user'?
+samples/src/test/CoreBinderTestView.js(122,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/CoreBinderTestView.js(122,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/CoreBinderTestView.js(127,14): error TS2551: Property 'use' does not exist on type 'CoreBinderTestView'. Did you mean 'user'?
+samples/src/test/CoreBinderTestView.js(132,14): error TS2551: Property 'use' does not exist on type 'CoreBinderTestView'. Did you mean 'user'?
+samples/src/test/CoreBinderTestView.js(138,14): error TS2551: Property 'use' does not exist on type 'CoreBinderTestView'. Did you mean 'user'?
+samples/src/test/CoreBinderTestView.js(142,43): error TS7006: Parameter 'user' implicitly has an 'any' type.
+samples/src/test/CoreBinderTestView.js(143,43): error TS7006: Parameter 'user' implicitly has an 'any' type.
+samples/src/test/CoreBinderTestView.js(148,14): error TS2551: Property 'use' does not exist on type 'CoreBinderTestView'. Did you mean 'user'?
+samples/src/test/CoreBinderTestView.js(152,39): error TS7006: Parameter 'user' implicitly has an 'any' type.
+samples/src/test/CoreBinderTestView.js(153,39): error TS7006: Parameter 'user' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(1,23): error TS2307: Cannot find module 'wsui' or its corresponding type declarations.
+samples/src/test/FieldChooserView.js(83,14): error TS2339: Property 'use' does not exist on type 'FieldChooserView'.
+samples/src/test/FieldChooserView.js(87,35): error TS7006: Parameter 'field' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(93,14): error TS2339: Property 'use' does not exist on type 'FieldChooserView'.
+samples/src/test/FieldChooserView.js(96,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(96,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(103,14): error TS2339: Property 'use' does not exist on type 'FieldChooserView'.
+samples/src/test/FieldChooserView.js(107,34): error TS7006: Parameter 'field' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(112,14): error TS2339: Property 'use' does not exist on type 'FieldChooserView'.
+samples/src/test/FieldChooserView.js(115,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(115,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(123,14): error TS2339: Property 'use' does not exist on type 'FieldChooserView'.
+samples/src/test/FieldChooserView.js(126,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(126,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(133,14): error TS2339: Property 'use' does not exist on type 'FieldChooserView'.
+samples/src/test/FieldChooserView.js(136,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(136,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(139,14): error TS2339: Property 'use' does not exist on type 'FieldChooserView'.
+samples/src/test/FieldChooserView.js(142,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(142,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(148,14): error TS2339: Property 'use' does not exist on type 'FieldChooserView'.
+samples/src/test/FieldChooserView.js(151,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(151,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(154,14): error TS2339: Property 'use' does not exist on type 'FieldChooserView'.
+samples/src/test/FieldChooserView.js(157,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(157,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(166,20): error TS7006: Parameter 'event' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(166,27): error TS7006: Parameter 'targetIndex' implicitly has an 'any' type.
+samples/src/test/FieldChooserView.js(187,20): error TS7006: Parameter 'index' implicitly has an 'any' type.
+samples/src/test/LifecycleNestedView.js(1,23): error TS2307: Cannot find module 'wsui' or its corresponding type declarations.
+samples/src/test/LifecycleNestedView.js(20,14): error TS2339: Property 'use' does not exist on type 'LifecycleNestedView'.
+samples/src/test/LifecycleTestView.js(1,23): error TS2307: Cannot find module 'wsui' or its corresponding type declarations.
+samples/src/test/LifecycleTestView.js(50,14): error TS2339: Property 'use' does not exist on type 'LifecycleTestView'.
+samples/src/test/LifecycleTestView.js(53,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/LifecycleTestView.js(53,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/LifecycleTestView.js(58,14): error TS2339: Property 'use' does not exist on type 'LifecycleTestView'.
+samples/src/test/LifecycleTestView.js(66,14): error TS2339: Property 'use' does not exist on type 'LifecycleTestView'.
+samples/src/test/LifecycleTestView.js(69,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/LifecycleTestView.js(69,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/LifecycleTestView.js(79,14): error TS2339: Property 'use' does not exist on type 'LifecycleTestView'.
+samples/src/test/LifecycleTestView.js(83,60): error TS7006: Parameter 'item' implicitly has an 'any' type.
+samples/src/test/LifecycleTestView.js(84,40): error TS7006: Parameter 'item' implicitly has an 'any' type.
+samples/src/test/LocationView.js(3,23): error TS2307: Cannot find module 'wsui' or its corresponding type declarations.
+samples/src/test/LocationView.js(134,14): error TS2339: Property 'use' does not exist on type 'LocationView'.
+samples/src/test/LocationView.js(142,14): error TS2339: Property 'use' does not exist on type 'LocationView'.
+samples/src/test/LocationView.js(145,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/LocationView.js(145,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/LocationView.js(157,14): error TS2339: Property 'use' does not exist on type 'LocationView'.
+samples/src/test/LocationView.js(159,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/LocationView.js(159,26): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/LocationView.js(164,14): error TS2339: Property 'use' does not exist on type 'LocationView'.
+samples/src/test/LocationView.js(168,35): error TS7006: Parameter 'result' implicitly has an 'any' type.
+samples/src/test/LocationView.js(168,46): error TS2869: Right operand of ?? is unreachable because the left operand is never nullish.
+samples/src/test/LocationView.js(169,42): error TS7006: Parameter 'result' implicitly has an 'any' type.
+samples/src/test/LocationView.js(170,32): error TS7006: Parameter 'result' implicitly has an 'any' type.
+samples/src/test/LocationView.js(171,34): error TS7006: Parameter 'result' implicitly has an 'any' type.
+samples/src/test/LocationView.js(172,36): error TS7006: Parameter 'result' implicitly has an 'any' type.
+samples/src/test/LocationView.js(173,35): error TS7006: Parameter 'result' implicitly has an 'any' type.
+samples/src/test/LocationView.js(174,36): error TS7006: Parameter 'result' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(1,23): error TS2307: Cannot find module 'wsui' or its corresponding type declarations.
+samples/src/test/ShoppingListView.js(102,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(107,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(116,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(119,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(119,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(129,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(135,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(141,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(151,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(157,20): error TS7006: Parameter 'left' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(157,26): error TS7006: Parameter 'right' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(170,29): error TS7006: Parameter 'item' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(171,33): error TS7006: Parameter 'item' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(179,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(182,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(182,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(186,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(189,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(189,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(193,14): error TS2339: Property 'use' does not exist on type 'ShoppingListView'.
+samples/src/test/ShoppingListView.js(196,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(196,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(219,16): error TS7006: Parameter 'index' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(224,14): error TS7006: Parameter 'index' implicitly has an 'any' type.
+samples/src/test/ShoppingListView.js(224,21): error TS7006: Parameter 'delta' implicitly has an 'any' type.
+samples/src/test/TodoView.js(1,23): error TS2307: Cannot find module 'wsui' or its corresponding type declarations.
+samples/src/test/TodoView.js(106,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(112,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(116,36): error TS7006: Parameter 'todos' implicitly has an 'any' type.
+samples/src/test/TodoView.js(120,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(123,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/TodoView.js(123,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/TodoView.js(130,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(134,22): error TS7006: Parameter 'todo' implicitly has an 'any' type.
+samples/src/test/TodoView.js(134,28): error TS7006: Parameter 'key' implicitly has an 'any' type.
+samples/src/test/TodoView.js(134,33): error TS7006: Parameter 'view' implicitly has an 'any' type.
+samples/src/test/TodoView.js(142,31): error TS7006: Parameter 'todo' implicitly has an 'any' type.
+samples/src/test/TodoView.js(143,45): error TS7006: Parameter 'todo' implicitly has an 'any' type.
+samples/src/test/TodoView.js(148,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(151,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/TodoView.js(151,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/TodoView.js(155,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(158,20): error TS7006: Parameter 'value' implicitly has an 'any' type.
+samples/src/test/TodoView.js(158,27): error TS7006: Parameter 'context' implicitly has an 'any' type.
+samples/src/test/TodoView.js(163,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(169,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(175,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(182,14): error TS2339: Property 'use' does not exist on type 'TodoView'.
+samples/src/test/TodoView.js(208,21): error TS7006: Parameter 'key' implicitly has an 'any' type.
+samples/src/test/TodoView.js(218,16): error TS7006: Parameter 'key' implicitly has an 'any' type.

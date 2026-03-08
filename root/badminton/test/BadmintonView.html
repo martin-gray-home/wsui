@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="data:,">
+
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.classless.min.css">
+    <link rel="stylesheet" href="../../badminton/assets/customize.css">
+
+    <script>
+        const useLocal = location.hostname === "localhost";
+
+        const map = {
+            imports: {
+                "@wsui/wsui": useLocal  ? "../../wsui/index.js" : "/node_modules/@wsui/wsui/index.js",
+                "badminton": useLocal  ? "../../badminton/index.js" : "/node_modules/badminton/index.js"
+            }
+        };
+
+        console.info("Loading import map:", map)
+
+        const script = document.createElement("script");
+        script.type = "importmap";
+        script.textContent = JSON.stringify(map);
+        document.currentScript.after(script);
+    </script>
+
+    <script type="module">
+        import "@wsui/wsui"
+        import "badminton"
+    </script>
+</head>
+
+<body>
+    <badminton-main-view></badminton-main-view>
+</body>
+</html>

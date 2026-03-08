@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.classless.min.css">
+
+    <title>Test Page</title>
+
+    <script type="importmap" >
+        {
+             "imports": {
+                 "@wsui/wsui": "../../wsui/index.js",
+                 "test": "../src/test/index.js"
+            }
+        }
+    </script>
+
+    <script type="module">
+        import * as wsui from "@wsui/wsui";
+        import "test";
+        import { Mocking } from "./Mocking.js";
+
+        // Install mocks before enabling views
+        // await Mocking.install();
+
+    </script>
+</head>
+
+<body>
+
+    <article>
+        <h1>WSUI View Demo</h1>
+
+        <test-lifecycle-test-view></test-lifecycle-test-view>
+    </article>
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "OpenCage Geocoding API",
+    "version": "1.0.0",
+    "description": "Minimal OpenAPI definition for reverse/forward geocoding via the /geocode/v1/json endpoint."
+  },
+  "servers": [
+    {
+      "url": "https://api.opencagedata.com"
+    }
+  ],
+  "paths": {
+    "/geocode/v1/json": {
+      "get": {
+        "operationId": "getGeocode",
+        "summary": "Forward or reverse geocoding",
+        "description": "Returns geocoding results for a latitude/longitude pair or for a text query.",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "required": true,
+            "description": "API key for OpenCage",
+            "schema": { "type": "string" }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "description": "Query string: \"lat,lon\" or a text address.",
+            "schema": {
+              "type": "string",
+              "example": "52.5432379, 13.4142133"
+            }
+          },
+          {
+            "name": "pretty",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "enum": [0, 1],
+              "default": 0
+            }
+          },
+          {
+            "name": "no_annotations",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "enum": [0, 1],
+              "default": 0
+            }
+          },
+          {
+            "name": "no_dedupe",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "enum": [0, 1],
+              "default": 0
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 10
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "en"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Geocoding results",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeocodeResponse"
+                }
+              }
+            }
+          },
+          "400": { "description": "Invalid request" },
+          "401": { "description": "Invalid API key" },
+          "402": { "description": "Quota exceeded" },
+          "403": { "description": "Forbidden" },
+          "429": { "description": "Too many requests" }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "GeocodeResponse": {
+        "type": "object",
+        "properties": {
+          "documentation": { "type": "string" },
+          "licenses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "url": { "type": "string" }
+              }
+            }
+          },
+          "rate": {
+            "type": "object",
+            "properties": {
+              "limit": { "type": "integer" },
+              "remaining": { "type": "integer" },
+              "reset": { "type": "integer" }
+            }
+          },
+          "results": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/GeocodeResult" }
+          },
+          "status": {
+            "type": "object",
+            "properties": {
+              "code": { "type": "integer" },
+              "message": { "type": "string" }
+            }
+          },
+          "stay_informed": {
+            "type": "object",
+            "properties": {
+              "blog": { "type": "string" },
+              "twitter": { "type": "string" }
+            }
+          },
+          "thanks": { "type": "string" },
+          "timestamp": {
+            "type": "object",
+            "properties": {
+              "created_http": { "type": "string" },
+              "created_unix": { "type": "integer" }
+            }
+          },
+          "total_results": { "type": "integer" }
+        }
+      },
+      "GeocodeResult": {
+        "type": "object",
+        "properties": {
+          "bounds": {
+            "type": "object",
+            "properties": {
+              "northeast": { "$ref": "#/components/schemas/LatLng" },
+              "southwest": { "$ref": "#/components/schemas/LatLng" }
+            }
+          },
+          "components": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "formatted": { "type": "string" },
+          "geometry": { "$ref": "#/components/schemas/LatLng" }
+        }
+      },
+      "LatLng": {
+        "type": "object",
+        "properties": {
+          "lat": { "type": "number" },
+          "lng": { "type": "number" }
+        }
+      }
+    }
+  }
+}

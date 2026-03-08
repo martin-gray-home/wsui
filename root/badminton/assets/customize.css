@@ -1,0 +1,82 @@
+/*
+ STRUCTURE ONLY related customization
+ We avoid classes so that your HTML views only contain structural elements
+*/
+
+:root {
+    --pico-font-family-sans-serif: system-ui, sans-serif;
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+nav {
+    padding-inline: 1rem;
+    padding-block: 0;
+    /*display: flex;*/
+    /*flex-wrap: wrap;*/
+    gap: 1rem;
+}
+
+
+ul {
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+
+h1 {
+    margin: 0.2rem;
+}
+
+label {
+    align-items: center;
+}
+
+
+/* Skinnier font for headings */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 300;
+}
+
+
+
+/* Sections are always padded around */
+section {
+    padding: 1rem;
+}
+
+section + section {
+    padding: 0.5rem;
+}
+
+
+/* Give articles same adding as sections */
+article {
+    padding: 1rem;
+}
+
+article + article {
+    padding-top: 0.5rem;
+}
+
+/* Images have rounded edges */
+img {
+    border-radius: 0.75rem;
+}
+
+
+
+main > article > * > section {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+main > article > * > section > article {
+    flex: 1 1 400px;
+}
